@@ -1,0 +1,18 @@
+================ Training Loss (Tue Jun 16 17:11:28 2026) ================
+random seed: 61883815
+================ Training Loss (Tue Jun 16 17:11:41 2026) ================
+================ Training Loss (Tue Jun 16 17:11:41 2026) ================
+random seed: 70449014
+random seed: 41730028
+================ Training Loss (Tue Jun 16 17:11:41 2026) ================
+random seed: 9633358
+================ Training Loss (Tue Jun 16 17:11:41 2026) ================
+random seed: 35061199
+================ Training Loss (Tue Jun 16 17:14:29 2026) ================
+random seed: 98257833
+================ Training Loss (Tue Jun 16 17:16:09 2026) ================
+random seed: 81791626
+================ Training Loss (Tue Jun 16 17:21:13 2026) ================
+random seed: 53512635
+================ Training Loss (Tue Jun 16 22:00:01 2026) ================
+random seed: 90757739
